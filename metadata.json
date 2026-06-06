@@ -1,0 +1,6 @@
+{
+  "name": "Media Downloader",
+  "description": "Download videos and music from TikTok (without watermark), Instagram, YouTube, and Google Drive securely and easily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
